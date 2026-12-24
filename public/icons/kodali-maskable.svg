@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#f2f3f3"/>
+  <g transform="translate(51.2 51.2) scale(.8)">
+    <text x="256" y="292" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="238" fill="#25292b">K</text>
+    <path d="M208 322h96" stroke="#aeb4b6" stroke-width="2"/>
+    <text x="256" y="373" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="43" letter-spacing="3" fill="#25292b">KoDaLi</text>
+    <text x="256" y="406" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" letter-spacing="3.5" fill="#777f82">ПАНЕЛЬ ВЛАДЕЛЬЦА</text>
+  </g>
+</svg>

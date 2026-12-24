@@ -83,3 +83,79 @@ body{background:var(--paper);color:var(--ink)}
   .row-price{grid-column:3;grid-row:1/3;font-size:18px}
   .row-arrow{grid-column:4;grid-row:1/3;width:16px;height:16px}
 }
+
+/* Mobile owner panel: expose the complete navigation and keep controls inside the viewport. */
+.admin-menu-toggle{display:none}
+@media(max-width:680px){
+  .admin-page,.admin-shell,.admin-main,.admin-content{width:100%;min-width:0;max-width:100%}
+  .admin-page{overflow-x:clip}
+  .admin-shell{display:block;min-height:100svh}
+  .admin-side{position:sticky;top:0;z-index:35;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0;min-height:64px;padding:10px 14px}
+  .admin-side .wordmark{margin:0;font-size:23px}
+  .admin-side .wordmark span{display:none}
+  .admin-label{display:none}
+  .admin-menu-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 12px;border:1px solid rgba(255,255,255,.2);background:#343a3c;color:#fff;font-size:12px;cursor:pointer}
+  .admin-menu-toggle svg{flex:none}
+  .admin-nav{display:none;position:absolute;top:100%;left:0;right:0;max-height:calc(100svh - 64px);overflow-y:auto;overscroll-behavior:contain;padding:8px 12px 12px;background:#25292b;box-shadow:0 12px 24px rgba(20,24,25,.16)}
+  .admin-side-open .admin-nav{display:grid}
+  .admin-side-open .admin-nav button{display:flex}
+  .admin-nav button,.admin-nav a{min-height:46px;padding:11px 12px;white-space:normal;font-size:13px;line-height:1.35}
+  .admin-nav button svg,.admin-nav a svg{flex:none}
+  .admin-main{padding:21px 14px 32px}
+  .admin-top{align-items:flex-start;gap:12px;padding-bottom:16px}
+  .admin-top .eyebrow{margin-bottom:9px}
+  .admin-top h1{font-size:clamp(23px,6vw,29px);line-height:1.15;overflow-wrap:anywhere}
+  .admin-top>span{max-width:48%;text-align:right;overflow-wrap:anywhere;line-height:1.4;font-size:10px}
+  .admin-content{margin:21px auto 0}
+  .admin-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+  .stat{min-width:0;padding:12px 9px}
+  .stat span{font-size:9px;line-height:1.35;overflow-wrap:anywhere}
+  .stat strong,.admin-stats .stat strong{font-size:clamp(19px,6vw,24px);overflow-wrap:anywhere}
+  .admin-panel{min-width:0;padding:15px;overflow:visible}
+  .admin-panel h2{font-size:20px;line-height:1.25;overflow-wrap:anywhere}
+  .admin-panel-head{align-items:flex-start;flex-wrap:wrap;gap:12px;margin-bottom:15px}
+  .admin-panel-head>div{min-width:0;flex:1 1 180px}
+  .admin-panel-head .admin-save{min-height:42px;max-width:100%;white-space:normal;text-align:center}
+  .admin-search{width:100%;min-width:0}
+  .admin-search input{min-width:0;font-size:16px}
+  .admin-records{width:100%;min-width:0}
+  .admin-record{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:7px 10px;width:100%;min-width:0;padding:14px 0}
+  .record-main{grid-column:1/-1;width:100%;min-width:0;gap:10px}
+  .record-main>img{width:52px;height:48px;flex:none}
+  .record-main>div{min-width:0;flex:1}
+  .record-main strong,.record-main span{display:block;max-width:none;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;line-height:1.45}
+  .record-main strong{font-size:14px}
+  .record-main span{font-size:11px}
+  .record-meta{min-width:0;white-space:normal;overflow-wrap:anywhere;font-size:12px}
+  .record-meta em{display:inline-block;margin:3px 0 0 5px}
+  .record-actions{justify-self:end;gap:5px}
+  .icon-button{min-width:40px;min-height:40px;display:inline-grid;place-items:center}
+  .admin-table{display:block;width:100%;min-width:0;overflow-x:auto;overscroll-behavior-x:contain}
+  .admin-table th,.admin-table td{white-space:nowrap}
+  .admin-table input{font-size:16px}
+  .media-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .media-item{min-width:0;padding:7px}
+  .media-item>img{height:clamp(100px,32vw,145px)}
+  .media-item>div span{min-width:0;overflow-wrap:anywhere;white-space:normal}
+  .media-select{min-height:40px;white-space:normal;line-height:1.3}
+  .upload-button{min-height:42px;white-space:nowrap}
+  .admin-modal-backdrop{place-items:start center;padding:8px;overflow-y:auto;overscroll-behavior:contain}
+  .admin-edit-modal{width:100%;max-width:100%;max-height:calc(100svh - 16px);padding:16px;overflow-x:hidden;overscroll-behavior:contain}
+  .edit-head{gap:10px}
+  .edit-head h2{font-size:23px;line-height:1.2}
+  .edit-fields{grid-template-columns:minmax(0,1fr);gap:14px}
+  .edit-fields label,.edit-fields label.field-wide{grid-column:auto;min-width:0;font-size:12px;line-height:1.4}
+  .edit-fields input:not([type=checkbox]),.edit-fields select,.edit-fields textarea{min-width:0;max-width:100%;font-size:16px;line-height:1.45}
+  .edit-fields textarea{min-height:105px;resize:vertical}
+  .edit-fields input[type=file]{width:100%;min-width:0;max-width:100%;font-size:13px}
+  .edit-preview{width:min(100%,240px);height:auto;max-height:190px;object-fit:contain;object-position:left center}
+  .gallery-edit{max-width:100%;gap:7px}
+  .gallery-edit span{flex:none}
+  .edit-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .edit-actions button{min-height:44px;padding:10px 8px}
+  .admin-save,.secondary-button{min-height:42px}
+  .admin-form{width:calc(100% - 28px);max-width:440px;margin:8vh auto;padding:22px 18px}
+  .admin-form h1{font-size:27px}
+  .admin-form label{font-size:12px}
+  .admin-form input{width:100%;min-width:0;font-size:16px}
+}
